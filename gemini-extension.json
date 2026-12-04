@@ -1,0 +1,11 @@
+{
+  "name": "docstar",
+  "version": "1.0.0",
+  "description": "DocStar turns your product's API into published docs that your users' AI assistants can read and call.",
+  "mcpServers": {
+    "docstar": {
+      "httpUrl": "https://mcp.docstar.io/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
